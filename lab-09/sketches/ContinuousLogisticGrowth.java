@@ -7,11 +7,11 @@ public class ContinuousLogisticGrowth extends JPanel {
     static final int HEIGHT = 600;
 
     // Parameters
-    double r = 1.0;     // growth rate
-    double K = 1.0;     // carrying capacity
-    double x0 = 0.1;    // initial population
-    double dt = 0.05;   // time step
-    double tMax = 20;   // total time
+    double r = 2.0;
+double K = 2.0;
+double x0 = 0.5;
+double dt = 0.05;
+double tMax = 20;
 
     // Data storage
     ArrayList<Double> time = new ArrayList<>();

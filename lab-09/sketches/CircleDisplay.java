@@ -9,11 +9,11 @@ public class CircleDisplay extends JPanel {
         setBackground(Color.WHITE);
     }
     
-    // Draw a blue circle centered in the panel.
+    // Draw a red circle centered in the panel.
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
-        g.setColor(Color.BLUE);
-        int diameter = 100;
+       g.setColor(Color.RED);
+int diameter = 200;
         int x = (WIDTH - diameter) / 2;
         int y = (HEIGHT - diameter) / 2;
         g.fillOval(x, y, diameter, diameter);

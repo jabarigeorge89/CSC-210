@@ -19,9 +19,9 @@ public class MultispeciesContinuousSimulation extends JPanel {
 
     private void simulate() {
         // Initial populations
-        double C = 0.9;
-        double R = 0.5;
-        double W = 0.2;
+       double C = 0.5;
+double R = 0.3;
+double W = 0.1;
 
         // Parameters
         double rC = 1.5, KC = 1.0;
